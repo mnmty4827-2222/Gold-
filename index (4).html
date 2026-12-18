@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#100d1c">
+  <meta name="description" content="AM PLUS؛ قدرتی فراتر از پرداخت">
+  <title>AM PLUS | قدرتی فراتر از پرداخت</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark">AM<span>+</span></div>
+        <div><strong>AM PLUS</strong><small>قدرتی فراتر از پرداخت</small></div>
+      </div>
+      <button class="avatar" id="profileBtn" aria-label="پروفایل">م</button>
+    </header>
+
+    <main>
+      <section class="welcome">
+        <div><span class="eyebrow">داشبورد شما</span><h1>سلام، خوش اومدی 👋</h1><p>همه پرداخت‌هات، یک‌جا و ساده.</p></div>
+        <div class="sparkle">✦</div>
+      </section>
+
+      <section class="balance-card">
+        <div class="balance-head"><span>موجودی کیف پول آزمایشی</span><span class="secure">● محیط نمایشی</span></div>
+        <div class="balance-value"><strong id="balance">۲۵۰٬۰۰۰</strong><small>تومان</small></div>
+        <div class="balance-bottom">
+          <span>آخرین به‌روزرسانی: همین حالا</span>
+          <button class="light-btn" id="addMoney">＋ افزایش موجودی</button>
+        </div>
+        <div class="card-glow"></div>
+      </section>
+
+      <section class="quick-section">
+        <div class="section-title"><h2>خدمات پرکاربرد</h2><span>سریع و آسان</span></div>
+        <div class="service-grid">
+          <button class="service" data-service="شارژ"><span class="service-icon pink">▣</span><b>خرید شارژ</b><small>همراه اول، ایرانسل</small></button>
+          <button class="service" data-service="بسته اینترنت"><span class="service-icon blue">◉</span><b>بسته اینترنت</b><small>بسته‌های متنوع</small></button>
+          <button class="service" data-service="پرداخت قبض"><span class="service-icon orange">▤</span><b>پرداخت قبض</b><small>قبض‌های خدماتی</small></button>
+          <button class="service" data-service="انتقال وجه"><span class="service-icon green">⇄</span><b>انتقال وجه</b><small>در نسخه‌های بعدی</small></button>
+        </div>
+      </section>
+
+      <section class="promo">
+        <div><span class="promo-label">به‌زودی در AM PLUS</span><h3>پرداخت‌های هوشمند،<br>تجربه‌ای متفاوت.</h3><p>امکانات بیشتر در راه است.</p></div>
+        <div class="promo-art">✧</div>
+      </section>
+
+      <section class="transactions">
+        <div class="section-title"><h2>تراکنش‌های اخیر</h2><button id="clearHistory" class="text-btn">پاک‌کردن</button></div>
+        <div id="transactionList" class="transaction-list">
+          <div class="empty-state"><span>◷</span><b>هنوز تراکنشی ثبت نشده</b><small>فعالیت‌های شما اینجا نمایش داده می‌شود.</small></div>
+        </div>
+      </section>
+    </main>
+
+    <nav class="bottom-nav">
+      <button class="nav-item active"><span>⌂</span><small>خانه</small></button>
+      <button class="nav-item" id="navServices"><span>▦</span><small>خدمات</small></button>
+      <button class="nav-item" id="navHistory"><span>◷</span><small>تراکنش‌ها</small></button>
+      <button class="nav-item" id="navProfile"><span>♙</span><small>حساب من</small></button>
+    </nav>
+  </div>
+
+  <div class="modal-backdrop" id="modal" aria-hidden="true">
+    <div class="modal">
+      <button class="close" id="closeModal" aria-label="بستن">×</button>
+      <div class="modal-symbol" id="modalSymbol">✦</div>
+      <h2 id="modalTitle">خدمات AM PLUS</h2>
+      <p id="modalText">این بخش در نسخه نمایشی قرار دارد.</p>
+      <div id="modalFields"></div>
+      <button class="primary-btn" id="modalAction">متوجه شدم</button>
+      <small class="demo-note">نسخه آزمایشی؛ هیچ پرداخت واقعی انجام نمی‌شود.</small>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+  <script src="config.js"></script>\n  <script src="app.js"></script>
+</body>
+</html>
